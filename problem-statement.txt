@@ -1,0 +1,3 @@
+Age checks at cinemas are usually manual, so they're inconsistent, slow at busy times, and prone to human error. Existing deep learning age estimators are mostly built to minimize average error across all ages, not to decide reliably whether someone is above or below a rating threshold (e.g., 15 or 18). This project proposes a deep learning-based facial age estimation system tailored to movie rating verification, and evaluates its accuracy near the age thresholds, its fairness across demographics, and its suitability for real-time use.
+
+Facial age estimation using deep learning for effective age verification at cinemas
